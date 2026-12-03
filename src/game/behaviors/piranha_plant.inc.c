@@ -336,6 +336,8 @@ void bhv_piranha_plant_loop(void) {
     cur_obj_call_action_function(TablePiranhaPlantActions);
 
     // In WF, hide all Piranha Plants once high enough up.
+    //stupid
+    /*
     if (gCurrLevelNum == LEVEL_WF) {
         if (gMarioObject->oPosY > 3400.0f) {
             cur_obj_hide();
@@ -343,6 +345,7 @@ void bhv_piranha_plant_loop(void) {
             cur_obj_unhide();
         }
     }
+    */
 
     o->oInteractStatus = 0;
 }
